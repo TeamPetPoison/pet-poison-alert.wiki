@@ -1,3 +1,30 @@
+## Project Cards (Issues)
+
+### Project Board
+Here's the project board to see the issues
+https://github.com/orgs/TeamPetPoison/projects/3/views/1
+
+### Ready to work
+These are cards that are unassigned (unless someone forgot to move their card) and can be picked up. Don't forget to assign yourself once you've picked up an issue. 
+
+### In Progress
+Once you've started working on your issue please move it to in progress status (column)
+
+### Code Review
+Once you've request a code review please move the card here
+
+### Done
+Once the branch is merged it should be automatically moved by GitHub to the done column but if it doesn't you or someone else can do that.
+
+## Creating Issues / Reporting Bugs / Ideas you'd like to Add
+If you have an idea that you want be a feature, report a bug, or for whatever other reason you want to create new issues you can do so.
+
+Here and just click the new issue button
+https://github.com/TeamPetPoison/pethealthreportservice/issues
+
+It should be automatically added to the project board but if not you can link the project to the issue. It should appear in the very first column (status) as unsorted.
+
+
 ## Git Branches
 
 ### Format
@@ -23,17 +50,3 @@ See https://github.com/TeamPetPoison/pethealthreportservice/pull/11 as an exampl
 ### Code Review
 When started put `WIP` in the title of your PR. When you're ready for review remove `WIP` from the title and request some reviewers. 
 Please add comments on your code for reviewers for anything you'd like to point out.
-
-## Project Cards (Issues)
-
-### Ready to work
-These are cards that are unassigned (unless someone forgot to move their card) and can be picked up. Don't forget to assign yourself once you've picked up an issue. 
-
-### In Progress
-Once you've started working on your issue please move it to in progress status (column)
-
-### Code Review
-Once you've request a code review please move the card here
-
-### Done
-Once the branch is merged it should be automatically moved by GitHub to the done column but if it doesn't you or someone else can do that.
