@@ -25,6 +25,9 @@ https://github.com/TeamPetPoison/pethealthreportservice/issues
 It should be automatically added to the project board but if not you can link the project to the issue. It should appear in the very first column (status) as unsorted.
 
 
+### Quick Fix
+if you have a real quick fix and don't want to create an issue please follow the branch name convention just drop the issue. You might have a card to the board however linking to the PR #.
+
 ## Git Branches
 
 ### Format
