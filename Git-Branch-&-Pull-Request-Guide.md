@@ -15,8 +15,25 @@ tl/issue-3-setup-admin-env
 
 ## Pull Requests
 
-In your pull request please include a link to your issue and a brief description.
+In your pull request please include a link to your issue and a brief description. Please use a short descriptive title.
 
 ### Example
 See https://github.com/TeamPetPoison/pethealthreportservice/pull/11 as an example.
 
+### Code Review
+When started put `WIP` in the title of your PR. When you're ready for review remove `WIP` from the title and request some reviewers. 
+Please add comments on your code for reviewers for anything you'd like to point out.
+
+## Project Cards (Issues)
+
+### Ready to work
+These are cards that are unassigned (unless someone forgot to move their card) and can be picked up. Don't forget to assign yourself once you've picked up an issue. 
+
+### In Progress
+Once you've started working on your issue please move it to in progress status (column)
+
+### Code Review
+Once you've request a code review please move the card here
+
+### Done
+Once the branch is merged it should be automatically moved by GitHub to the done column but if it doesn't you or someone else can do that.
