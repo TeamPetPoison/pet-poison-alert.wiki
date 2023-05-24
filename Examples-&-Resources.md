@@ -3,7 +3,7 @@
 Just a list of resources to glean ideas from
 
 ### Sample Map Apps
-* [Cyprus Poison Alert - Skippy Kit](https://www.google.com/maps/d/u/0/viewer?msa=0&ie=UTF8&t=h&z=9&mid=1xcX5jATKtbJuuHWlJk2YQ6zuTq4&ll=35.040679835222434%2C-0.05698732712478449
+* [Cyprus Poison Alert](https://www.google.com/maps/d/u/0/viewer?msa=0&ie=UTF8&t=h&z=9&mid=1xcX5jATKtbJuuHWlJk2YQ6zuTq4&ll=35.040679835222434%2C-0.05698732712478449)
 * [OpenStreetMap](https://www.openstreetmap.org/)
 * [FixMyStreet](https://www.fixmystreet.com/around?lat=53.24719&lon=-0.54049&js=1&zoom=0)
 
