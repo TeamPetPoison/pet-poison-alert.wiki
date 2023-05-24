@@ -9,6 +9,8 @@ Just a list of resources to glean ideas from
 
 ### Location Search
 * [Leaflet GeoSearch](https://smeijer.github.io/leaflet-geosearch/providers/openstreetmap)
+* [Nominatim Location API](https://nominatim.org/release-docs/latest/api/Overview/)
+* [Reverse DNS by IP](https://ipapi.co/json/)
 
 
 ### Design 
